@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"require\\('/home/gbeke/danforoute/node_modules/fastify'\\)\")",
+      "Read(//home/gbeke/danforoute/**)",
+      "Bash(npm install *)",
+      "Bash(echo \"EXIT:$?\")"
+    ]
+  }
+}

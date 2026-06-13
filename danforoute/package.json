@@ -1,0 +1,15 @@
+{
+  "name": "danforoute",
+  "version": "1.0.0",
+  "description": "Simplified public transport router for Lagos commuters",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.28.1",
+    "@fastify/static": "^7.0.4",
+    "@fastify/compress": "^7.0.3"
+  }
+}

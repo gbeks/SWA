@@ -1,0 +1,172 @@
+{
+  "nodes": [
+    {
+      "node_id": "NODE-IKEJA-ALONG-01",
+      "display_name": "Ikeja Along Bus Stop",
+      "colloquial_aliases": ["Under Bridge Ikeja", "Along", "Ikeja Along"],
+      "coordinates": { "latitude": 6.5942, "longitude": 3.3414 },
+      "landmark_context": "Directly under the pedestrian bridge facing the railway line on Agege Motor Road.",
+      "lga": "Ikeja"
+    },
+    {
+      "node_id": "NODE-OSHODI-TERM3-03",
+      "display_name": "Oshodi Interchange Terminal 3",
+      "colloquial_aliases": ["Oshodi Terminal", "New Oshodi Park", "Oshodi"],
+      "coordinates": { "latitude": 6.5544, "longitude": 3.3444 },
+      "landmark_context": "Inside the gated concrete terminal structure. Ticketing booths arranged by bay numbers.",
+      "lga": "Oshodi-Isolo"
+    },
+    {
+      "node_id": "NODE-OBALENDE-TERM-01",
+      "display_name": "Obalende Terminal",
+      "colloquial_aliases": ["Obalende", "Obalende Bus Stop"],
+      "coordinates": { "latitude": 6.4482, "longitude": 3.4236 },
+      "landmark_context": "Large open terminal near the bridge. BRT bays on the left, danfo park on the right.",
+      "lga": "Lagos Island"
+    },
+    {
+      "node_id": "NODE-CMS-01",
+      "display_name": "CMS Bus Stop",
+      "colloquial_aliases": ["CMS", "Carter Motor Stop", "Marina CMS"],
+      "coordinates": { "latitude": 6.4530, "longitude": 3.3958 },
+      "landmark_context": "At the foot of Carter Bridge. Look for the overhead flyover and the ferry jetty sign.",
+      "lga": "Lagos Island"
+    },
+    {
+      "node_id": "NODE-YABA-01",
+      "display_name": "Yaba Bus Stop",
+      "colloquial_aliases": ["Yaba", "Yaba Junction", "Sabo Yaba"],
+      "coordinates": { "latitude": 6.5050, "longitude": 3.3740 },
+      "landmark_context": "Opposite the UNILAG main gate junction. Conductors line up along Herbert Macaulay Way.",
+      "lga": "Yaba"
+    },
+    {
+      "node_id": "NODE-OJOTA-01",
+      "display_name": "Ojota Bus Stop",
+      "colloquial_aliases": ["Ojota", "Ojota Park", "New Garage Ojota"],
+      "coordinates": { "latitude": 6.5910, "longitude": 3.3850 },
+      "landmark_context": "Next to the overhead bridge. Long-distance parks are behind the market stalls.",
+      "lga": "Kosofe"
+    },
+    {
+      "node_id": "NODE-BERGER-01",
+      "display_name": "Berger Bus Stop",
+      "colloquial_aliases": ["Berger", "Alausa Berger", "CMD Road Berger"],
+      "coordinates": { "latitude": 6.6237, "longitude": 3.3570 },
+      "landmark_context": "Directly at the Lagos-Ibadan expressway on-ramp junction. Major interchange for northbound routes.",
+      "lga": "Ikeja"
+    },
+    {
+      "node_id": "NODE-VI-AJOSE-01",
+      "display_name": "Victoria Island (Ajose Adeogun)",
+      "colloquial_aliases": ["VI", "Victoria Island", "Ajose"],
+      "coordinates": { "latitude": 6.4285, "longitude": 3.4218 },
+      "landmark_context": "On Ajose Adeogun Street. Drop-off point is opposite the UBA headquarters building.",
+      "lga": "Eti-Osa"
+    },
+    {
+      "node_id": "NODE-LEKKI-PHASE1-01",
+      "display_name": "Lekki Phase 1 Gate",
+      "colloquial_aliases": ["Lekki", "Lekki Phase 1", "Lekki Gate"],
+      "coordinates": { "latitude": 6.4456, "longitude": 3.4732 },
+      "landmark_context": "At the Lekki Phase 1 roundabout, beside the gate. Danfos park inside the estate service road.",
+      "lga": "Eti-Osa"
+    },
+    {
+      "node_id": "NODE-AJAH-01",
+      "display_name": "Ajah Bus Stop",
+      "colloquial_aliases": ["Ajah", "Ajah Park", "Ajah Junction"],
+      "coordinates": { "latitude": 6.4686, "longitude": 3.5712 },
+      "landmark_context": "At the T-junction off the Lekki-Epe Expressway. The park is beside the Total filling station.",
+      "lga": "Eti-Osa"
+    },
+    {
+      "node_id": "NODE-MILE12-01",
+      "display_name": "Mile 12 Market Bus Stop",
+      "colloquial_aliases": ["Mile 12", "Mile Twelve", "Mile 12 Park"],
+      "coordinates": { "latitude": 6.6013, "longitude": 3.3920 },
+      "landmark_context": "In front of the international market main entrance. Very busy — watch for conductors blocking the road.",
+      "lga": "Kosofe"
+    },
+    {
+      "node_id": "NODE-KETU-01",
+      "display_name": "Ketu Bus Stop",
+      "colloquial_aliases": ["Ketu", "Alapere Ketu", "Ketu Park"],
+      "coordinates": { "latitude": 6.5880, "longitude": 3.3980 },
+      "landmark_context": "Near the overhead bridge at Ketu-Alapere junction. Look for the Shoprite mall direction sign.",
+      "lga": "Kosofe"
+    },
+    {
+      "node_id": "NODE-IKORODU-TERM-01",
+      "display_name": "Ikorodu Terminal",
+      "colloquial_aliases": ["Ikorodu", "Ikorodu Park", "Garage Ikorodu"],
+      "coordinates": { "latitude": 6.6194, "longitude": 3.5067 },
+      "landmark_context": "The main terminus at Ikorodu town. Buses to Lagos Island depart from the eastern bay.",
+      "lga": "Ikorodu"
+    },
+    {
+      "node_id": "NODE-TBS-01",
+      "display_name": "TBS Bus Stop",
+      "colloquial_aliases": ["TBS", "Tafawa Balewa Square", "Race Course"],
+      "coordinates": { "latitude": 6.4540, "longitude": 3.3884 },
+      "landmark_context": "Directly in front of Tafawa Balewa Square. BRT stop is on the left heading toward Broad Street.",
+      "lga": "Lagos Island"
+    },
+    {
+      "node_id": "NODE-AGEGE-01",
+      "display_name": "Agege Motor Road Bus Stop",
+      "colloquial_aliases": ["Agege", "Agege Park", "Pen Cinema Agege"],
+      "coordinates": { "latitude": 6.6108, "longitude": 3.3167 },
+      "landmark_context": "By the Pen Cinema flyover. Buses heading Ikeja depart from the inbound lane side.",
+      "lga": "Agege"
+    },
+    {
+      "node_id": "NODE-MARYLAND-01",
+      "display_name": "Maryland Bus Stop",
+      "colloquial_aliases": ["Maryland", "Maryland Mall", "Ikorodu Road Maryland"],
+      "coordinates": { "latitude": 6.5647, "longitude": 3.3617 },
+      "landmark_context": "Opposite the Maryland Mall entrance on Ikorodu Road. BRT stop is clearly marked.",
+      "lga": "Ikeja"
+    },
+    {
+      "node_id": "NODE-SURULERE-01",
+      "display_name": "Surulere Bus Stop (Ojuelegba)",
+      "colloquial_aliases": ["Surulere", "Ojuelegba", "Ojuelegba Bridge"],
+      "coordinates": { "latitude": 6.4980, "longitude": 3.3600 },
+      "landmark_context": "Under the Ojuelegba bridge. Both inbound and outbound danfos queue along the service road.",
+      "lga": "Surulere"
+    },
+    {
+      "node_id": "NODE-MILE2-01",
+      "display_name": "Mile 2 Bus Stop",
+      "colloquial_aliases": ["Mile 2", "Orile Mile 2", "Festac Mile 2"],
+      "coordinates": { "latitude": 6.4736, "longitude": 3.3147 },
+      "landmark_context": "At the intersection of Lagos-Badagry Expressway. Look for the overhead BRT station.",
+      "lga": "Amuwo-Odofin"
+    },
+    {
+      "node_id": "NODE-FESTAC-01",
+      "display_name": "Festac Town 2nd Avenue",
+      "colloquial_aliases": ["Festac", "Festac Town", "2nd Avenue Festac"],
+      "coordinates": { "latitude": 6.4628, "longitude": 3.2932 },
+      "landmark_context": "On the 2nd Avenue internal road. Keke Marwa and korope queues start at the avenue head.",
+      "lga": "Amuwo-Odofin"
+    },
+    {
+      "node_id": "NODE-LMRT-IKEJA-01",
+      "display_name": "Ikeja Rail Station (LMRT Red Line)",
+      "colloquial_aliases": ["Ikeja Station", "Ikeja Rail", "LMRT Ikeja"],
+      "coordinates": { "latitude": 6.6018, "longitude": 3.3515 },
+      "landmark_context": "Ikeja station on the LMRT Red Line. Ticketing counters inside the gated terminal. Cash and card accepted.",
+      "lga": "Ikeja"
+    },
+    {
+      "node_id": "NODE-LMRT-OSHODI-01",
+      "display_name": "Oshodi Rail Station (LMRT Red Line)",
+      "colloquial_aliases": ["Oshodi Station", "Oshodi Rail", "LMRT Oshodi"],
+      "coordinates": { "latitude": 6.5558, "longitude": 3.3501 },
+      "landmark_context": "Elevated station directly above the Oshodi interchange. Escalator access from Terminal 3 walkway.",
+      "lga": "Oshodi-Isolo"
+    }
+  ]
+}

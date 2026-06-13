@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="theme-color" content="#F5A623" />
+  <meta name="description" content="Step-by-step Lagos public transport directions with live fare ranges." />
+  <title>DanfoRoute — Lagos Transit Guide</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <button class="btn-icon" id="btnMenu" aria-label="Saved Routes">&#9776;</button>
+      <div class="logo">
+        <span class="logo-danfo">&#x1F68C;</span>
+        <span class="logo-text">DanfoRoute</span>
+      </div>
+      <button class="btn-icon" id="btnHelp" aria-label="Help">&#63;</button>
+    </div>
+  </header>
+
+  <!-- Saved Routes Drawer -->
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <span>Saved Routes</span>
+      <button class="btn-icon" id="btnCloseDrawer" aria-label="Close">&#10005;</button>
+    </div>
+    <div id="savedRoutesList" class="saved-list"></div>
+  </aside>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <main class="app-main">
+    <!-- Search Card -->
+    <section class="search-card" id="searchCard">
+      <div class="input-group">
+        <label class="input-label" for="inputOrigin">FROM</label>
+        <div class="input-row">
+          <span class="input-icon origin-dot"></span>
+          <input
+            id="inputOrigin"
+            class="route-input"
+            type="text"
+            placeholder="Where are you starting from? (e.g., Ikeja Along)"
+            autocomplete="off"
+            aria-autocomplete="list"
+            aria-controls="suggOrigin"
+            aria-expanded="false"
+          />
+          <button class="clear-btn" id="clearOrigin" aria-label="Clear origin" hidden>&#10005;</button>
+        </div>
+        <ul class="suggestions" id="suggOrigin" role="listbox" aria-label="Origin suggestions"></ul>
+      </div>
+
+      <div class="swap-row">
+        <div class="route-line"></div>
+        <button class="swap-btn" id="btnSwap" aria-label="Swap origin and destination">&#8645;</button>
+        <div class="route-line"></div>
+      </div>
+
+      <div class="input-group">
+        <label class="input-label" for="inputDest">TO</label>
+        <div class="input-row">
+          <span class="input-icon dest-dot"></span>
+          <input
+            id="inputDest"
+            class="route-input"
+            type="text"
+            placeholder="Where are you going? (e.g., Obalende Terminal)"
+            autocomplete="off"
+            aria-autocomplete="list"
+            aria-controls="suggDest"
+            aria-expanded="false"
+          />
+          <button class="clear-btn" id="clearDest" aria-label="Clear destination" hidden>&#10005;</button>
+        </div>
+        <ul class="suggestions" id="suggDest" role="listbox" aria-label="Destination suggestions"></ul>
+      </div>
+
+      <button class="find-btn" id="btnFind">
+        <span id="btnFindText">FIND ROUTES</span>
+        <span id="btnFindSpinner" class="spinner" hidden></span>
+      </button>
+    </section>
+
+    <!-- Peak Banner -->
+    <div class="peak-banner" id="peakBanner" hidden></div>
+
+    <!-- Results Section -->
+    <section class="results-section" id="resultsSection" hidden>
+      <div class="results-header" id="resultsHeader"></div>
+      <div id="routeCards"></div>
+    </section>
+
+    <!-- Error / Empty State -->
+    <div class="empty-state" id="emptyState" hidden>
+      <div class="empty-icon">&#128652;</div>
+      <p id="emptyMsg">No routes found.</p>
+      <p class="empty-hint">Try routing through a major hub like Oshodi or CMS.</p>
+    </div>
+  </main>
+
+  <!-- Help Modal -->
+  <div class="modal-overlay" id="helpOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+      <div class="modal-header">
+        <span id="helpTitle">How DanfoRoute Works</span>
+        <button class="btn-icon" id="btnCloseHelp" aria-label="Close help">&#10005;</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Fares shown are estimated ranges</strong> — actual prices may vary, especially during peak hours.</p>
+        <h3>Peak Hours (Lagos)</h3>
+        <ul>
+          <li><strong>Morning Peak:</strong> 6:30 AM – 9:30 AM (fares to Island ~1.4x)</li>
+          <li><strong>Evening Peak:</strong> 4:30 PM – 8:30 PM (fares to Mainland ~1.5x)</li>
+        </ul>
+        <h3>Vehicle Types</h3>
+        <ul>
+          <li>&#x1F68C; <strong>Danfo</strong> — Yellow informal bus. Cash only.</li>
+          <li>&#x1F68E; <strong>BRT</strong> — Blue/Red formal bus. Cowry Card preferred.</li>
+          <li>&#x1F690; <strong>Korope</strong> — Green minibus feeder. Cash only.</li>
+          <li>&#x1F6FA; <strong>Keke Marwa</strong> — Tricycle for last-mile. Fixed fare.</li>
+          <li>&#x1F686; <strong>LMRT Rail</strong> — Lagos train. Ticketed at station.</li>
+        </ul>
+        <p class="modal-note">Your last 5 searched routes are saved offline. No account needed.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/app.js" defer></script>
+</body>
+</html>

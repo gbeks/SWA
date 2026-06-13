@@ -1,0 +1,268 @@
+{
+  "edges": [
+    {
+      "edge_id": "EDGE-IKEJA-ALONG-TO-OSHODI",
+      "origin_node_id": "NODE-IKEJA-ALONG-01",
+      "destination_node_id": "NODE-OSHODI-TERM3-03",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 15,
+      "boarding_blueprint": "Walk to the roadside directly beneath the concrete flyover pedestrian bridge. Look for conductors shouting 'Oshodi straight'. Do not board moving buses. Queue forms on the left lane.",
+      "pricing": { "base_min": 200, "base_max": 300, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-OSHODI-TO-OBALENDE-BRT",
+      "origin_node_id": "NODE-OSHODI-TERM3-03",
+      "destination_node_id": "NODE-OBALENDE-TERM-01",
+      "modality": "MOD-BRT",
+      "duration_minutes": 35,
+      "boarding_blueprint": "Proceed through Security Gate Alpha into Terminal 3. Approach Loading Bay 4. Ensure your Cowry Card has minimum NGN 600 balance or purchase a single-use token at Booth 2.",
+      "pricing": { "base_min": 600, "base_max": 900, "currency": "NGN" },
+      "corridor_type": "island",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-OSHODI-TO-CMS-BRT",
+      "origin_node_id": "NODE-OSHODI-TERM3-03",
+      "destination_node_id": "NODE-CMS-01",
+      "modality": "MOD-BRT",
+      "duration_minutes": 40,
+      "boarding_blueprint": "Enter Terminal 3 through Gate Alpha. Take Loading Bay 5 for CMS-bound BRT. Tap Cowry Card at the turnstile before boarding.",
+      "pricing": { "base_min": 700, "base_max": 1000, "currency": "NGN" },
+      "corridor_type": "island",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-OBALENDE-TO-CMS-KEKE",
+      "origin_node_id": "NODE-OBALENDE-TERM-01",
+      "destination_node_id": "NODE-CMS-01",
+      "modality": "MOD-KEKE",
+      "duration_minutes": 10,
+      "boarding_blueprint": "Exit the terminal toward the lagoon side. Keke Marwa line up along the service road. Tell the rider 'CMS' before boarding. Fixed fare — no negotiation.",
+      "pricing": { "base_min": 200, "base_max": 300, "currency": "NGN" },
+      "corridor_type": "island",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-OBALENDE-TO-VI-DANFO",
+      "origin_node_id": "NODE-OBALENDE-TERM-01",
+      "destination_node_id": "NODE-VI-AJOSE-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 20,
+      "boarding_blueprint": "From the main Obalende terminal shed, walk past the Cowry kiosk and board a danfo shouting 'VI' or 'Victoria Island'. Enter from the roadside — not the market side.",
+      "pricing": { "base_min": 200, "base_max": 400, "currency": "NGN" },
+      "corridor_type": "island",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-VI-TO-LEKKI-DANFO",
+      "origin_node_id": "NODE-VI-AJOSE-01",
+      "destination_node_id": "NODE-LEKKI-PHASE1-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 25,
+      "boarding_blueprint": "Walk to Ozumba Mbadiwe Avenue. Board yellow buses with 'Lekki' displayed on the windscreen. They fill up quickly — arrive early during peak.",
+      "pricing": { "base_min": 300, "base_max": 500, "currency": "NGN" },
+      "corridor_type": "island",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-LEKKI-TO-AJAH-DANFO",
+      "origin_node_id": "NODE-LEKKI-PHASE1-01",
+      "destination_node_id": "NODE-AJAH-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 35,
+      "boarding_blueprint": "At the Lekki Phase 1 roundabout, board danfos on the outer ring. Confirm with conductor 'Ajah?' before entering. Buses run every 10-15 minutes.",
+      "pricing": { "base_min": 300, "base_max": 500, "currency": "NGN" },
+      "corridor_type": "island",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-OJOTA-TO-MILE12-DANFO",
+      "origin_node_id": "NODE-OJOTA-01",
+      "destination_node_id": "NODE-MILE12-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 15,
+      "boarding_blueprint": "From the Ojota overhead bridge service road, join the queue for danfos marked 'Mile 12'. Conductors shout 'Mile Twelve!'. Journey is direct with no stops.",
+      "pricing": { "base_min": 150, "base_max": 250, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-MILE12-TO-IKORODU-DANFO",
+      "origin_node_id": "NODE-MILE12-01",
+      "destination_node_id": "NODE-IKORODU-TERM-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 50,
+      "boarding_blueprint": "Cross the foot bridge to the inner park behind Mile 12 market. Buses for 'Ikorodu' depart from the back row. Pay only after seated — agree fare before boarding.",
+      "pricing": { "base_min": 400, "base_max": 600, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-KETU-TO-OJOTA-KOROPE",
+      "origin_node_id": "NODE-KETU-01",
+      "destination_node_id": "NODE-OJOTA-01",
+      "modality": "MOD-KOROPE",
+      "duration_minutes": 10,
+      "boarding_blueprint": "At the Ketu-Alapere junction, look for green minibuses along the roadside. They stop short at Ojota bridge — alight at the traffic light, not at the park.",
+      "pricing": { "base_min": 100, "base_max": 200, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": false
+    },
+    {
+      "edge_id": "EDGE-OJOTA-TO-KETU-KOROPE",
+      "origin_node_id": "NODE-OJOTA-01",
+      "destination_node_id": "NODE-KETU-01",
+      "modality": "MOD-KOROPE",
+      "duration_minutes": 10,
+      "boarding_blueprint": "From the Ojota park service road, join the korope queue heading 'Ketu'. Minibuses run every 5 minutes. Tell the driver to stop at Alapere junction.",
+      "pricing": { "base_min": 100, "base_max": 200, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": false
+    },
+    {
+      "edge_id": "EDGE-MARYLAND-TO-OSHODI-BRT",
+      "origin_node_id": "NODE-MARYLAND-01",
+      "destination_node_id": "NODE-OSHODI-TERM3-03",
+      "modality": "MOD-BRT",
+      "duration_minutes": 20,
+      "boarding_blueprint": "Use the BRT elevated walkway at Maryland station. Tap your Cowry Card or purchase a token. Oshodi-bound trains run every 15 minutes from Bay 3.",
+      "pricing": { "base_min": 300, "base_max": 400, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-IKEJA-TO-MARYLAND-DANFO",
+      "origin_node_id": "NODE-IKEJA-ALONG-01",
+      "destination_node_id": "NODE-MARYLAND-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 20,
+      "boarding_blueprint": "From Ikeja Along (Under Bridge), cross to the inbound lane. Board danfos shouting 'Maryland'. These buses follow Ikorodu Road directly to the Maryland Mall junction.",
+      "pricing": { "base_min": 200, "base_max": 300, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-YABA-TO-OSHODI-DANFO",
+      "origin_node_id": "NODE-YABA-01",
+      "destination_node_id": "NODE-OSHODI-TERM3-03",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 20,
+      "boarding_blueprint": "At Yaba junction on Herbert Macaulay Way, look for conductors calling 'Oshodi'. Buses depart from the roadside, not the park. Alight at the Terminal 3 main gate.",
+      "pricing": { "base_min": 200, "base_max": 350, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-SURULERE-TO-YABA-KEKE",
+      "origin_node_id": "NODE-SURULERE-01",
+      "destination_node_id": "NODE-YABA-01",
+      "modality": "MOD-KEKE",
+      "duration_minutes": 12,
+      "boarding_blueprint": "Under Ojuelegba bridge, Keke Marwa taxis queue on the service road. Tell the rider 'Yaba Sabo'. Fixed route — no need to negotiate. Maximum 3 passengers.",
+      "pricing": { "base_min": 150, "base_max": 250, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-CMS-TO-TBS-WALK",
+      "origin_node_id": "NODE-CMS-01",
+      "destination_node_id": "NODE-TBS-01",
+      "modality": "MOD-KEKE",
+      "duration_minutes": 8,
+      "boarding_blueprint": "From CMS, take a Keke Marwa on Broad Street toward Race Course. Tell the rider 'TBS gate'. Drops you at the Tafawa Balewa Square main entrance.",
+      "pricing": { "base_min": 100, "base_max": 200, "currency": "NGN" },
+      "corridor_type": "island",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-MILE2-TO-FESTAC-KOROPE",
+      "origin_node_id": "NODE-MILE2-01",
+      "destination_node_id": "NODE-FESTAC-01",
+      "modality": "MOD-KOROPE",
+      "duration_minutes": 15,
+      "boarding_blueprint": "At Mile 2 BRT overhead station, descend to the service road. Board green mini-buses marked 'Festac'. They enter through the 1st Avenue gate and drop at 2nd Avenue head.",
+      "pricing": { "base_min": 150, "base_max": 250, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-OSHODI-TO-MILE2-BRT",
+      "origin_node_id": "NODE-OSHODI-TERM3-03",
+      "destination_node_id": "NODE-MILE2-01",
+      "modality": "MOD-BRT",
+      "duration_minutes": 30,
+      "boarding_blueprint": "From Terminal 3, go to Bay 7 for Festac/Mile 2 BRT. These buses use the dedicated lane on Lagos-Badagry Expressway. Cowry Card required — minimum balance NGN 400.",
+      "pricing": { "base_min": 400, "base_max": 600, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-IKEJA-TO-BERGER-DANFO",
+      "origin_node_id": "NODE-IKEJA-ALONG-01",
+      "destination_node_id": "NODE-BERGER-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 25,
+      "boarding_blueprint": "At Ikeja Along, cross to the outbound lane (Agege Motor Road). Board danfos calling 'Berger'. They head up to the expressway junction without stopping.",
+      "pricing": { "base_min": 250, "base_max": 400, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-AGEGE-TO-IKEJA-DANFO",
+      "origin_node_id": "NODE-AGEGE-01",
+      "destination_node_id": "NODE-IKEJA-ALONG-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 20,
+      "boarding_blueprint": "At the Pen Cinema flyover (Agege), join the inbound queue. Conductors shout 'Ikeja Along' or 'Under Bridge'. Buses fill fast during morning peak.",
+      "pricing": { "base_min": 200, "base_max": 300, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-LMRT-IKEJA-TO-OSHODI",
+      "origin_node_id": "NODE-LMRT-IKEJA-01",
+      "destination_node_id": "NODE-LMRT-OSHODI-01",
+      "modality": "MOD-LMRT",
+      "duration_minutes": 8,
+      "boarding_blueprint": "Enter Ikeja Rail Station from the pedestrian gate on Obafemi Awolowo Way. Purchase ticket at the counter (NGN 250 flat). Board the Red Line train on Platform 1. Exit at Oshodi station.",
+      "pricing": { "base_min": 250, "base_max": 250, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-LMRT-OSHODI-TO-OSHODI-TERM",
+      "origin_node_id": "NODE-LMRT-OSHODI-01",
+      "destination_node_id": "NODE-OSHODI-TERM3-03",
+      "modality": "MOD-KEKE",
+      "duration_minutes": 5,
+      "boarding_blueprint": "Exit Oshodi Rail Station via the escalator. At the base, take a Keke Marwa or walk 3 minutes along the covered walkway to Terminal 3 Gate Alpha.",
+      "pricing": { "base_min": 100, "base_max": 100, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-YABA-TO-SURULERE-DANFO",
+      "origin_node_id": "NODE-YABA-01",
+      "destination_node_id": "NODE-SURULERE-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 15,
+      "boarding_blueprint": "From Yaba junction, cross Herbert Macaulay Way toward the inbound side. Board danfos marked 'Surulere' or hear conductors calling 'Ojuelegba'. Drop at the bridge.",
+      "pricing": { "base_min": 150, "base_max": 250, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    },
+    {
+      "edge_id": "EDGE-IKEJA-TO-OJOTA-DANFO",
+      "origin_node_id": "NODE-IKEJA-ALONG-01",
+      "destination_node_id": "NODE-OJOTA-01",
+      "modality": "MOD-DANFO",
+      "duration_minutes": 20,
+      "boarding_blueprint": "From Ikeja Along (Under Bridge), join danfos on the Ikorodu Road side. Conductors shout 'Ojota!'. Alight at the overhead bridge — do not go further into the park.",
+      "pricing": { "base_min": 200, "base_max": 300, "currency": "NGN" },
+      "corridor_type": "mainland",
+      "bidirectional": true
+    }
+  ]
+}
